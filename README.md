@@ -1,3 +1,7 @@
+> **Fork notice (azjhf-dev).** This fork is Ash's local-only copy of upstream [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon), branch `local-only`, pinned to upstream tag **v1.3.76** (commit `f5eab936`). See **PIN.md** for the pin and the supply-chain verification, and **LOCAL-ONLY.md** for the no-account, no-upload setup on Windows 11 with dsh and Codex (`scripts/setup-local-win11.ps1` automates it). Upstream README follows unchanged.
+
+---
+
 <p align="center">
   <img src="images/beacon-lockup-light-mode.svg#gh-light-mode-only" alt="Beacon" width="480">
   <img src="images/beacon-lockup-dark-mode.svg#gh-dark-mode-only" alt="Beacon" width="480">
